@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cellar — Homebrew Manager for macOS</title>
+<meta name="description" content="Cellar is a fast, native macOS app for managing Homebrew packages — install, update, and clean up without touching the terminal.">
+<style>
+  :root {
+    --bg: #0d1117;
+    --bg-card: #161b22;
+    --text: #e6edf3;
+    --text-dim: #8b949e;
+    --accent: #4493f8;
+    --accent2: #a371f7;
+    --border: #21262d;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", sans-serif;
+    line-height: 1.6;
+  }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 0 24px; }
+  header { padding: 96px 0 64px; text-align: center; }
+  .logo {
+    width: 96px; height: 96px; border-radius: 22px;
+    background: linear-gradient(135deg, var(--accent), var(--accent2));
+    display: inline-flex; align-items: center; justify-content: center;
+    font-size: 48px; margin-bottom: 28px;
+    box-shadow: 0 16px 48px rgba(68,147,248,.25);
+  }
+  h1 { font-size: 52px; font-weight: 800; letter-spacing: -1.5px; }
+  .tagline { font-size: 21px; color: var(--text-dim); margin: 14px auto 36px; max-width: 560px; }
+  .cta {
+    display: inline-block; padding: 14px 34px; border-radius: 12px;
+    background: linear-gradient(135deg, var(--accent), var(--accent2));
+    color: #fff; text-decoration: none; font-weight: 600; font-size: 17px;
+    transition: transform .15s ease, box-shadow .15s ease;
+  }
+  .cta:hover { transform: translateY(-2px); box-shadow: 0 12px 32px rgba(68,147,248,.35); }
+  .cta-sub { display: block; margin-top: 14px; color: var(--text-dim); font-size: 13px; }
+  .grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 16px; padding: 24px 0 72px;
+  }
+  .card {
+    background: var(--bg-card); border: 1px solid var(--border);
+    border-radius: 14px; padding: 24px;
+  }
+  .card .icon { font-size: 26px; margin-bottom: 10px; }
+  .card h3 { font-size: 16px; margin-bottom: 6px; }
+  .card p { font-size: 14px; color: var(--text-dim); }
+  footer {
+    border-top: 1px solid var(--border);
+    padding: 28px 0 48px; text-align: center;
+    color: var(--text-dim); font-size: 13px;
+  }
+  footer a { color: var(--text-dim); }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="logo">🍷</div>
+      <h1>Cellar</h1>
+      <p class="tagline">A fast, native Homebrew manager for macOS. Install, update, and clean up your packages — without touching the terminal.</p>
+      <a class="cta" href="https://github.com/vysladkzl/cellar-releases/releases/latest">Download for macOS</a>
+      <span class="cta-sub">Free · macOS 14+ · Apple Silicon &amp; Intel</span>
+    </header>
+
+    <div class="grid">
+      <div class="card">
+        <div class="icon">🔍</div>
+        <h3>Discover 16,000+ packages</h3>
+        <p>Instant full-text search across every Homebrew formula and cask, with popularity stats and dependency info.</p>
+      </div>
+      <div class="card">
+        <div class="icon">⚡️</div>
+        <h3>One-click everything</h3>
+        <p>Install, update, and remove packages in the background with live progress — no commands, no terminal.</p>
+      </div>
+      <div class="card">
+        <div class="icon">🧹</div>
+        <h3>Disk health</h3>
+        <p>See exactly what Homebrew is costing you in disk space, and reclaim it — caches, old versions, orphaned dependencies.</p>
+      </div>
+      <div class="card">
+        <div class="icon">⚙️</div>
+        <h3>Services &amp; taps</h3>
+        <p>Start and stop background services, manage third-party taps — all from one polished native window.</p>
+      </div>
+    </div>
+
+    <footer>
+      <p>Cellar is an independent app and is not affiliated with the Homebrew project.</p>
+      <p><a href="https://github.com/vysladkzl/cellar-releases/releases">All releases</a></p>
+    </footer>
+  </div>
+</body>
+</html>
